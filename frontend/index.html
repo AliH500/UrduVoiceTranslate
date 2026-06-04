@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Urdu Voice Translate</title>
+    <style>
+      :root {
+        color-scheme: dark light;
+        --bg: #0e1117;
+        --fg: #e6edf3;
+        --accent: #2f81f7;
+        --muted: #8b949e;
+        --panel: #161b22;
+      }
+      html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg);
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+      body { display: flex; flex-direction: column; align-items: stretch; padding: 1.25rem; gap: 1rem; }
+      header h1 { margin: 0; font-size: 1.25rem; font-weight: 600; }
+      header p { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.85rem; }
+      #btn-start-stop {
+        appearance: none; border: 0; border-radius: 999px;
+        background: var(--accent); color: white;
+        font-size: 1.2rem; font-weight: 600;
+        padding: 1.5rem; min-height: 5rem;
+        cursor: pointer; touch-action: manipulation;
+      }
+      #btn-start-stop:disabled { opacity: 0.6; cursor: progress; }
+      #status { font-size: 0.95rem; color: var(--muted); min-height: 1.2em; }
+      #transcript {
+        flex: 1; background: var(--panel); border-radius: 0.75rem;
+        padding: 1rem; font-size: 1rem; line-height: 1.5;
+        overflow-y: auto; min-height: 8rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Urdu Voice Translate</h1>
+      <p>Milestone 1 - audio echo. No translation yet.</p>
+    </header>
+
+    <button id="btn-start-stop" type="button">Start</button>
+    <div id="status">Ready</div>
+    <div id="transcript">Tap Start to begin capture.</div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

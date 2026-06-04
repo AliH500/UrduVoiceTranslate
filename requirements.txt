@@ -1,0 +1,15 @@
+# Milestone 1 (echo loop) — active deps
+fastapi>=0.111
+uvicorn[standard]>=0.29
+
+# Pipeline deps — uncomment as each milestone wires the corresponding stage in
+# numpy>=1.26
+# silero-vad>=5.1
+# pyloudnorm>=0.1.1
+# diarize>=0.1
+# faster-whisper>=1.0
+# ollama>=0.3
+# edge-tts>=7.2
+
+# Dev / test
+pytest>=8.0
